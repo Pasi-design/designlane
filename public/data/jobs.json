@@ -1,16 +1,18 @@
 {
   "version": 1,
   "mode": "live",
-  "collectedAt": "2026-12-18T06:11:51+00:00",
-  "successfulSources": 34,
-  "configuredSources": 34,
+  "collectedAt": "2026-12-18T07:33:42+00:00",
+  "successfulSources": 47,
+  "configuredSources": 47,
   "sources": [
     {
       "company": "Figma",
       "source": "greenhouse",
       "board": "figma",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 9,
       "totalPublished": 155
     },
@@ -18,8 +20,10 @@
       "company": "Notion",
       "source": "ashby",
       "board": "notion",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 1,
       "totalPublished": 172
     },
@@ -27,8 +31,10 @@
       "company": "Linear",
       "source": "ashby",
       "board": "linear",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 3,
       "totalPublished": 32
     },
@@ -36,8 +42,10 @@
       "company": "Vercel",
       "source": "greenhouse",
       "board": "vercel",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 0,
       "totalPublished": 83
     },
@@ -45,8 +53,10 @@
       "company": "Stripe",
       "source": "greenhouse",
       "board": "stripe",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 14,
       "totalPublished": 742
     },
@@ -54,17 +64,21 @@
       "company": "Airbnb",
       "source": "greenhouse",
       "board": "airbnb",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 1,
-      "totalPublished": 181
+      "totalPublished": 180
     },
     {
       "company": "Dropbox",
       "source": "greenhouse",
       "board": "dropbox",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 2,
       "totalPublished": 85
     },
@@ -72,8 +86,10 @@
       "company": "Duolingo",
       "source": "greenhouse",
       "board": "duolingo",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 4,
       "totalPublished": 61
     },
@@ -81,8 +97,10 @@
       "company": "Discord",
       "source": "greenhouse",
       "board": "discord",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 2,
       "totalPublished": 24
     },
@@ -90,8 +108,10 @@
       "company": "Webflow",
       "source": "greenhouse",
       "board": "webflow",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 0,
       "totalPublished": 0
     },
@@ -99,8 +119,10 @@
       "company": "Cloudflare",
       "source": "greenhouse",
       "board": "cloudflare",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 0,
       "totalPublished": 558
     },
@@ -108,8 +130,10 @@
       "company": "GitLab",
       "source": "greenhouse",
       "board": "gitlab",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 0,
       "totalPublished": 234
     },
@@ -117,8 +141,10 @@
       "company": "Gusto",
       "source": "greenhouse",
       "board": "gusto",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 2,
       "totalPublished": 79
     },
@@ -126,8 +152,10 @@
       "company": "Twitch",
       "source": "greenhouse",
       "board": "twitch",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 0,
       "totalPublished": 41
     },
@@ -135,8 +163,10 @@
       "company": "Lyft",
       "source": "greenhouse",
       "board": "lyft",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 2,
       "totalPublished": 148
     },
@@ -144,8 +174,10 @@
       "company": "Ramp",
       "source": "ashby",
       "board": "ramp",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 4,
       "totalPublished": 183
     },
@@ -153,8 +185,10 @@
       "company": "Mercury",
       "source": "greenhouse",
       "board": "mercury",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 5,
       "totalPublished": 62
     },
@@ -162,8 +196,10 @@
       "company": "Brex",
       "source": "greenhouse",
       "board": "brex",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 4,
       "totalPublished": 274
     },
@@ -171,8 +207,10 @@
       "company": "Deel",
       "source": "ashby",
       "board": "deel",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 0,
       "totalPublished": 0
     },
@@ -180,8 +218,10 @@
       "company": "Calendly",
       "source": "greenhouse",
       "board": "calendly",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 0,
       "totalPublished": 2
     },
@@ -189,8 +229,10 @@
       "company": "Coinbase",
       "source": "greenhouse",
       "board": "coinbase",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 6,
       "totalPublished": 223
     },
@@ -198,8 +240,10 @@
       "company": "Faire",
       "source": "greenhouse",
       "board": "faire",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 2,
       "totalPublished": 64
     },
@@ -207,8 +251,10 @@
       "company": "Hightouch",
       "source": "ashby",
       "board": "hightouch",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 0,
       "totalPublished": 1
     },
@@ -216,8 +262,10 @@
       "company": "OpenAI",
       "source": "ashby",
       "board": "openai",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 5,
       "totalPublished": 890
     },
@@ -225,17 +273,21 @@
       "company": "Anthropic",
       "source": "greenhouse",
       "board": "anthropic",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 2,
-      "totalPublished": 720
+      "totalPublished": 721
     },
     {
       "company": "Perplexity",
       "source": "ashby",
       "board": "perplexity",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 4,
       "totalPublished": 151
     },
@@ -243,8 +295,10 @@
       "company": "Wealthsimple",
       "source": "lever",
       "board": "wealthsimple",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 0,
       "totalPublished": 0
     },
@@ -252,8 +306,10 @@
       "company": "Spotify",
       "source": "lever",
       "board": "spotify",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 0,
       "totalPublished": 0
     },
@@ -261,8 +317,10 @@
       "company": "360Learning",
       "source": "lever",
       "board": "360learning",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 1,
       "totalPublished": 40
     },
@@ -270,8 +328,10 @@
       "company": "Termgrid",
       "source": "lever",
       "board": "termgrid",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 3,
       "totalPublished": 6
     },
@@ -279,8 +339,10 @@
       "company": "Spiria",
       "source": "lever",
       "board": "spiria",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 2,
       "totalPublished": 4
     },
@@ -288,8 +350,10 @@
       "company": "Ellevation Education",
       "source": "lever",
       "board": "ellevationeducation",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 1,
       "totalPublished": 4
     },
@@ -297,8 +361,10 @@
       "company": "Life.Church",
       "source": "lever",
       "board": "life",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 2,
       "totalPublished": 35
     },
@@ -306,10 +372,155 @@
       "company": "Moneybox",
       "source": "lever",
       "board": "moneyboxapp",
+      "market": "International",
+      "url": null,
       "status": "ok",
-      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "checkedAt": "2026-12-18T07:29:42+00:00",
       "designJobs": 0,
       "totalPublished": 0
+    },
+    {
+      "company": "IFS",
+      "source": "smartrecruiters",
+      "board": "IFS1",
+      "market": "Sri Lanka",
+      "url": "https://careers.smartrecruiters.com/IFS1",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 0,
+      "totalPublished": 0
+    },
+    {
+      "company": "Revox",
+      "source": "careerpage",
+      "board": "revox",
+      "market": "Sri Lanka",
+      "url": "https://www.revox.io/careers",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 1,
+      "totalPublished": 1
+    },
+    {
+      "company": "HelaCode",
+      "source": "careerpage",
+      "board": "helacode",
+      "market": "Sri Lanka",
+      "url": "https://www.helacode.com/careers",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 1,
+      "totalPublished": 1
+    },
+    {
+      "company": "Lynkerr",
+      "source": "careerpage",
+      "board": "lynkerr",
+      "market": "Sri Lanka",
+      "url": "https://lynkerr.com/careers",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 1,
+      "totalPublished": 1
+    },
+    {
+      "company": "X365",
+      "source": "careerpage",
+      "board": "x365",
+      "market": "Sri Lanka",
+      "url": "https://x365.io/career/",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 1,
+      "totalPublished": 1
+    },
+    {
+      "company": "AResComp",
+      "source": "careerpage",
+      "board": "arescomp",
+      "market": "Sri Lanka",
+      "url": "https://www.arescomp.com/careers/",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 1,
+      "totalPublished": 1
+    },
+    {
+      "company": "WinCore",
+      "source": "careerpage",
+      "board": "wincore",
+      "market": "Sri Lanka",
+      "url": "https://wincore.lk/careers",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 1,
+      "totalPublished": 1
+    },
+    {
+      "company": "GritTech",
+      "source": "careerpage",
+      "board": "grittech",
+      "market": "Sri Lanka",
+      "url": "https://grittech.lk/careers",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 1,
+      "totalPublished": 1
+    },
+    {
+      "company": "Innovoo Solutions",
+      "source": "careerpage",
+      "board": "innovoo",
+      "market": "Sri Lanka",
+      "url": "https://innovoosolutions.com/job/ui-ux-designer/",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 1,
+      "totalPublished": 1
+    },
+    {
+      "company": "W3S Solutions",
+      "source": "careerpage",
+      "board": "w3s",
+      "market": "Sri Lanka",
+      "url": "https://w3s.lk/careers",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 1,
+      "totalPublished": 1
+    },
+    {
+      "company": "Velosius",
+      "source": "careerpage",
+      "board": "velosius",
+      "market": "Sri Lanka",
+      "url": "https://velosius.com/careers/",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 1,
+      "totalPublished": 1
+    },
+    {
+      "company": "DoMedia",
+      "source": "careerpage",
+      "board": "domedia",
+      "market": "Sri Lanka",
+      "url": "https://www.domedia.lk/careers/",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 1,
+      "totalPublished": 1
+    },
+    {
+      "company": "Webtezza",
+      "source": "careerpage",
+      "board": "webtezza",
+      "market": "Sri Lanka",
+      "url": "https://webtezza.com/careers/",
+      "status": "ok",
+      "checkedAt": "2026-12-18T07:33:42+00:00",
+      "designJobs": 2,
+      "totalPublished": 2
     }
   ],
   "jobs": [
@@ -343,10 +554,12 @@
       "source": "ashby",
       "postedAt": "2026-04-23T21:39:39.618+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:linear:ba8a41d2-4198-481a-a7f4-e09c5364ff7f",
@@ -374,10 +587,12 @@
       "source": "ashby",
       "postedAt": "2026-12-05T00:49:36.634+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:linear:eac7f181-d658-4943-9430-51bae2bcd110",
@@ -407,10 +622,12 @@
       "source": "ashby",
       "postedAt": "2026-08-03T19:57:33.020+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:notion:ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
@@ -438,10 +655,12 @@
       "source": "ashby",
       "postedAt": "2026-11-10T19:08:59.709+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:openai:3813977e-5940-456d-bf5a-16efcdc3a6dc",
@@ -468,10 +687,12 @@
       "source": "ashby",
       "postedAt": "2026-08-06T17:31:18.776+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:openai:3874db80-f3ec-4dd1-8d56-6441e8f7299d",
@@ -497,10 +718,12 @@
       "source": "ashby",
       "postedAt": "2026-10-21T19:54:03.629+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:openai:3d71df2d-7d19-4ca9-97c4-b361c8a362f9",
@@ -525,10 +748,12 @@
       "source": "ashby",
       "postedAt": "2026-10-23T01:31:14.260+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:openai:760746bd-8d4c-4972-9b59-4beefae05c8c",
@@ -554,10 +779,12 @@
       "source": "ashby",
       "postedAt": "2026-12-16T18:34:51.758+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:openai:919b3666-14c2-4c70-b28c-7a49fedc418e",
@@ -582,10 +809,12 @@
       "source": "ashby",
       "postedAt": "2026-11-19T17:38:47.691+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:perplexity:1354f2e8-56c8-4a66-81f8-eb5d5b944506",
@@ -610,10 +839,12 @@
       "source": "ashby",
       "postedAt": "2026-11-12T23:29:45.831+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:perplexity:14a45e74-9cde-4622-8172-1b6968810802",
@@ -639,10 +870,12 @@
       "source": "ashby",
       "postedAt": "2026-11-12T23:29:47.575+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:perplexity:74a5eaeb-0a4b-412b-ac3a-ad73403b3fb7",
@@ -667,10 +900,12 @@
       "source": "ashby",
       "postedAt": "2026-09-02T16:37:40.891+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:perplexity:9ce0fef8-7ead-4c0d-a71e-433bdd5b4d82",
@@ -696,10 +931,12 @@
       "source": "ashby",
       "postedAt": "2026-09-02T16:37:43.421+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:ramp:78b98c66-af59-4fa8-a5ae-d8af8d737976",
@@ -724,10 +961,12 @@
       "source": "ashby",
       "postedAt": "2026-06-08T20:49:17.168+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:ramp:b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9",
@@ -759,10 +998,12 @@
       "source": "ashby",
       "postedAt": "2026-11-12T20:01:54.072+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:ramp:baa94095-c976-46d0-8d18-25a951950714",
@@ -792,10 +1033,12 @@
       "source": "ashby",
       "postedAt": "2026-09-30T16:00:23.869+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "ashby:ramp:eca54d0e-232a-4c3e-bfcc-d6c6add393f5",
@@ -822,10 +1065,436 @@
       "source": "ashby",
       "postedAt": "2026-02-09T20:22:43.425+00:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
+    },
+    {
+      "id": "careerpage:arescomp:e6d5c878effbc2c73ac1cbf1",
+      "sourceKey": "careerpage:arescomp",
+      "title": "UI/UX Designer Intern – AResComp",
+      "company": "AResComp",
+      "location": "Bambalapitiya, Colombo 04, Sri Lanka",
+      "countries": [
+        "LK"
+      ],
+      "workplace": "Onsite",
+      "workOptions": [
+        "Onsite"
+      ],
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Internship",
+      "employment": "Internship",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "Wireframing",
+        "User research",
+        "Visual design"
+      ],
+      "url": "https://arescomp.com/careers/?job=18",
+      "source": "careerpage",
+      "postedAt": "2026-11-08",
+      "firstSeen": "2026-12-18T07:29:42+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": false,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:domedia:950dd1532c1660d6bede5865",
+      "sourceKey": "careerpage:domedia",
+      "title": "UI/UX Designer – Intern",
+      "company": "DoMedia",
+      "location": "Not specified",
+      "countries": [],
+      "workplace": "Not specified",
+      "workOptions": [
+        "Not specified"
+      ],
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Internship",
+      "employment": "Not specified",
+      "skills": [],
+      "url": "https://www.domedia.lk/careers/ui-ux-designer-intern/",
+      "source": "careerpage",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T07:31:52+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": false,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:grittech:5129fcf890144a044e77cbd2",
+      "sourceKey": "careerpage:grittech",
+      "title": "Product Designer",
+      "company": "GritTech",
+      "location": "Design, Full-time, Colombo / Remote (Sri Lanka)",
+      "countries": [
+        "LK"
+      ],
+      "workplace": "Remote",
+      "workOptions": [
+        "Remote"
+      ],
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "LK"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote (Sri Lanka)",
+      "seniority": "Not specified",
+      "employment": "Full-time",
+      "skills": [],
+      "url": "https://grittech.lk/careers/product-designer",
+      "source": "careerpage",
+      "postedAt": "2025-07-15",
+      "firstSeen": "2026-12-18T07:29:42+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": false,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:helacode:8cd3731da5197484ea1367c1",
+      "sourceKey": "careerpage:helacode",
+      "title": "UI/UX & Product Designer",
+      "company": "HelaCode",
+      "location": "Remote (Sri Lanka)",
+      "countries": [
+        "LK"
+      ],
+      "workplace": "Remote",
+      "workOptions": [
+        "Remote"
+      ],
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "LK"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote (Sri Lanka)",
+      "seniority": "Not specified",
+      "employment": "Full-time",
+      "skills": [
+        "Design systems"
+      ],
+      "url": "https://www.helacode.com/careers",
+      "source": "careerpage",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T07:29:42+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": true,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:innovoo:d97e304d6e82e0dfaf831741",
+      "sourceKey": "careerpage:innovoo",
+      "title": "UI/UX Designer & Developer",
+      "company": "Innovoo Solutions",
+      "location": "Full-Time 2-6 Years Experience On-site / Hybrid Colombo, Sri Lanka",
+      "countries": [
+        "LK"
+      ],
+      "workplace": "Hybrid",
+      "workOptions": [
+        "Hybrid",
+        "Onsite"
+      ],
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Full-time",
+      "skills": [],
+      "url": "https://innovoosolutions.com/job/ui-ux-designer/",
+      "source": "careerpage",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T07:29:42+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": true,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:lynkerr:223bbeb6f9018eddab271a50",
+      "sourceKey": "careerpage:lynkerr",
+      "title": "UI/UX Designer",
+      "company": "Lynkerr",
+      "location": "Colombo, Sri Lanka / Hybrid / Remote",
+      "countries": [
+        "LK"
+      ],
+      "workplace": "Hybrid",
+      "workOptions": [
+        "Hybrid",
+        "Remote"
+      ],
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "LK"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [],
+      "url": "https://lynkerr.com/careers",
+      "source": "careerpage",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T07:29:42+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": true,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:revox:0a8cfdea063c7a3313a5082a",
+      "sourceKey": "careerpage:revox",
+      "title": "Senior/Junior UI/UX Designer",
+      "company": "Revox",
+      "location": "Colombo, Sri Lanka",
+      "countries": [
+        "LK"
+      ],
+      "workplace": "Not specified",
+      "workOptions": [
+        "Not specified"
+      ],
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Senior",
+      "employment": "Full-time",
+      "skills": [],
+      "url": "https://www.revox.io/careers-senior-junior-ui-ux",
+      "source": "careerpage",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T07:29:42+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": false,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:velosius:872f738acc0e4936336936c0",
+      "sourceKey": "careerpage:velosius",
+      "title": "Intern — UI/UX Designer",
+      "company": "Velosius",
+      "location": "Sri Lanka (office)",
+      "countries": [
+        "LK"
+      ],
+      "workplace": "Not specified",
+      "workOptions": [
+        "Not specified"
+      ],
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Internship",
+      "employment": "Not specified",
+      "skills": [
+        "Design systems"
+      ],
+      "url": "https://velosius.com/contact/?role=Intern%20%E2%80%94%20UI%2FUX%20Designer",
+      "source": "careerpage",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T07:31:52+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": false,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:w3s:b182dc5dbca422165c3465af",
+      "sourceKey": "careerpage:w3s",
+      "title": "UI / UX Intern",
+      "company": "W3S Solutions",
+      "location": "Piliyandala",
+      "countries": [
+        "LK"
+      ],
+      "workplace": "Not specified",
+      "workOptions": [
+        "Not specified"
+      ],
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Internship",
+      "employment": "Internship",
+      "skills": [],
+      "url": "https://w3s.lk/careers/ui-ux-intern.php",
+      "source": "careerpage",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T07:31:52+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": false,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:webtezza:6355f6550fa7adee8f3135d1",
+      "sourceKey": "careerpage:webtezza",
+      "title": "Associate UI/UX Designer",
+      "company": "Webtezza",
+      "location": "Remote — eligibility not specified",
+      "countries": [],
+      "workplace": "Remote",
+      "workOptions": [
+        "Remote"
+      ],
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Junior",
+      "employment": "Full-time",
+      "skills": [],
+      "url": "https://webtezza.com/career/associate-ui-ux-designer/ https://webtezza.com/career/associate-ui-ux-designer/",
+      "source": "careerpage",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T07:31:52+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": false,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:webtezza:e6705101cef6a02ea3be9499",
+      "sourceKey": "careerpage:webtezza",
+      "title": "UI/UX Design Intern",
+      "company": "Webtezza",
+      "location": "Remote — eligibility not specified",
+      "countries": [],
+      "workplace": "Remote",
+      "workOptions": [
+        "Remote"
+      ],
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Internship",
+      "employment": "Full-time",
+      "skills": [],
+      "url": "https://webtezza.com/career/ui-ux-design-intern/ https://webtezza.com/career/ui-ux-design-intern/",
+      "source": "careerpage",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T07:31:52+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": false,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:wincore:185d89d7b78503d0e2c66a4d",
+      "sourceKey": "careerpage:wincore",
+      "title": "UI/UX Designer",
+      "company": "WinCore",
+      "location": "Colombo",
+      "countries": [
+        "LK"
+      ],
+      "workplace": "Not specified",
+      "workOptions": [
+        "Not specified"
+      ],
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Full-time",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "Design systems",
+        "Accessibility",
+        "HTML",
+        "CSS"
+      ],
+      "url": "https://wincore.lk/careers/ui-ux-designer",
+      "source": "careerpage",
+      "postedAt": "2026-12-05",
+      "firstSeen": "2026-12-18T07:29:42+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": false,
+      "market": "Sri Lanka"
+    },
+    {
+      "id": "careerpage:x365:d18c303bd89a806ba45d2b04",
+      "sourceKey": "careerpage:x365",
+      "title": "UI/UX Designer",
+      "company": "X365",
+      "location": "Nugegoda,Sri Lanka",
+      "countries": [
+        "LK"
+      ],
+      "workplace": "Remote",
+      "workOptions": [
+        "Remote"
+      ],
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "LK"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Nugegoda,Sri Lanka",
+      "seniority": "Not specified",
+      "employment": "Full-time",
+      "skills": [],
+      "url": "https://x365.io/career/",
+      "source": "careerpage",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T07:29:42+00:00",
+      "verifiedAt": "2026-12-18T07:33:42+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false,
+      "sharedPage": true,
+      "market": "Sri Lanka"
     },
     {
       "id": "greenhouse:airbnb:8121074",
@@ -853,10 +1522,12 @@
       "source": "greenhouse",
       "postedAt": "2026-08-11T04:20:47-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:anthropic:5152817008",
@@ -884,10 +1555,12 @@
       "source": "greenhouse",
       "postedAt": "2026-03-14T16:42:09-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:anthropic:5446776008",
@@ -917,10 +1590,12 @@
       "source": "greenhouse",
       "postedAt": "2026-10-08T23:12:41-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:brex:8616214002",
@@ -943,10 +1618,12 @@
       "source": "greenhouse",
       "postedAt": "2026-07-08T17:32:08-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:brex:8777938002",
@@ -971,10 +1648,12 @@
       "source": "greenhouse",
       "postedAt": "2026-09-02T13:28:19-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:brex:8777949002",
@@ -999,10 +1678,12 @@
       "source": "greenhouse",
       "postedAt": "2026-09-02T13:29:01-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:brex:8777953002",
@@ -1027,10 +1708,12 @@
       "source": "greenhouse",
       "postedAt": "2026-09-02T13:30:02-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:coinbase:8114474",
@@ -1055,10 +1738,12 @@
       "source": "greenhouse",
       "postedAt": "2026-08-07T13:26:58-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:coinbase:8280149",
@@ -1088,10 +1773,12 @@
       "source": "greenhouse",
       "postedAt": "2026-10-14T14:15:44-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:coinbase:8301285",
@@ -1121,10 +1808,12 @@
       "source": "greenhouse",
       "postedAt": "2026-10-19T13:38:54-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:coinbase:8397873",
@@ -1152,10 +1841,12 @@
       "source": "greenhouse",
       "postedAt": "2026-11-18T13:07:40-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:coinbase:8407169",
@@ -1180,10 +1871,12 @@
       "source": "greenhouse",
       "postedAt": "2026-11-28T18:52:19-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:coinbase:8439583",
@@ -1211,10 +1904,12 @@
       "source": "greenhouse",
       "postedAt": "2026-12-03T13:44:32-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:discord:8731898002",
@@ -1241,10 +1936,12 @@
       "source": "greenhouse",
       "postedAt": "2026-08-20T10:43:52-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:discord:8871293002",
@@ -1267,10 +1964,12 @@
       "source": "greenhouse",
       "postedAt": "2026-11-25T11:12:13-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:dropbox:8417461",
@@ -1297,10 +1996,12 @@
       "source": "greenhouse",
       "postedAt": "2026-12-07T20:32:20-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:dropbox:8417464",
@@ -1327,10 +2028,12 @@
       "source": "greenhouse",
       "postedAt": "2026-12-07T20:32:22-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:duolingo:8489189002",
@@ -1355,10 +2058,12 @@
       "source": "greenhouse",
       "postedAt": "2026-04-01T09:55:33-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:duolingo:8675713002",
@@ -1383,10 +2088,12 @@
       "source": "greenhouse",
       "postedAt": "2026-08-04T09:42:33-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:duolingo:8729596002",
@@ -1409,10 +2116,12 @@
       "source": "greenhouse",
       "postedAt": "2026-08-25T09:49:33-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:duolingo:8979122002",
@@ -1437,10 +2146,12 @@
       "source": "greenhouse",
       "postedAt": "2026-12-09T14:11:17-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:faire:8445628002",
@@ -1468,10 +2179,12 @@
       "source": "greenhouse",
       "postedAt": "2026-03-02T18:38:24-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:faire:8940599002",
@@ -1498,10 +2211,12 @@
       "source": "greenhouse",
       "postedAt": "2026-11-12T19:04:41-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:figma:5711913004",
@@ -1526,10 +2241,12 @@
       "source": "greenhouse",
       "postedAt": "2025-11-21T11:05:35-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:figma:6126976004",
@@ -1554,10 +2271,12 @@
       "source": "greenhouse",
       "postedAt": "2026-07-29T12:33:52-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:figma:6180005004",
@@ -1586,10 +2305,12 @@
       "source": "greenhouse",
       "postedAt": "2026-09-14T13:36:15-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:figma:6201114004",
@@ -1615,10 +2336,12 @@
       "source": "greenhouse",
       "postedAt": "2026-09-22T19:04:41-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:figma:6231027004",
@@ -1646,10 +2369,12 @@
       "source": "greenhouse",
       "postedAt": "2026-10-26T10:48:17-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:figma:6247174004",
@@ -1677,10 +2402,12 @@
       "source": "greenhouse",
       "postedAt": "2026-11-10T04:48:39-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:figma:6251104004",
@@ -1707,10 +2434,12 @@
       "source": "greenhouse",
       "postedAt": "2026-11-16T15:10:26-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:figma:6251950004",
@@ -1736,10 +2465,12 @@
       "source": "greenhouse",
       "postedAt": "2026-11-16T11:08:09-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:figma:6282422004",
@@ -1767,10 +2498,12 @@
       "source": "greenhouse",
       "postedAt": "2026-12-10T15:38:59-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:gusto:6625049",
@@ -1795,10 +2528,12 @@
       "source": "greenhouse",
       "postedAt": "2025-08-04T19:55:29-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:gusto:8281363",
@@ -1822,10 +2557,12 @@
       "source": "greenhouse",
       "postedAt": "2026-10-15T12:16:07-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:lyft:8797069002",
@@ -1851,10 +2588,12 @@
       "source": "greenhouse",
       "postedAt": "2026-09-11T13:50:25-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:lyft:8908003002",
@@ -1881,10 +2620,12 @@
       "source": "greenhouse",
       "postedAt": "2026-10-23T17:24:26-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:mercury:6143552004",
@@ -1915,10 +2656,12 @@
       "source": "greenhouse",
       "postedAt": "2026-08-13T21:16:04-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:mercury:6236623004",
@@ -1950,10 +2693,12 @@
       "source": "greenhouse",
       "postedAt": "2026-10-27T16:30:51-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:mercury:6273729004",
@@ -1982,10 +2727,12 @@
       "source": "greenhouse",
       "postedAt": "2026-12-11T11:21:52-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:mercury:6283895004",
@@ -2014,10 +2761,12 @@
       "source": "greenhouse",
       "postedAt": "2026-12-08T14:20:59-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:mercury:6291979004",
@@ -2046,10 +2795,12 @@
       "source": "greenhouse",
       "postedAt": "2026-12-15T10:19:28-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:7202630",
@@ -2075,10 +2826,12 @@
       "source": "greenhouse",
       "postedAt": "2025-09-26T11:40:08-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:7954207",
@@ -2107,10 +2860,12 @@
       "source": "greenhouse",
       "postedAt": "2026-05-29T11:48:35-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:7980578",
@@ -2136,10 +2891,12 @@
       "source": "greenhouse",
       "postedAt": "2026-06-04T14:34:56-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:8031782",
@@ -2162,10 +2919,12 @@
       "source": "greenhouse",
       "postedAt": "2026-07-08T12:24:52-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:8165259",
@@ -2190,10 +2949,12 @@
       "source": "greenhouse",
       "postedAt": "2026-09-01T08:11:08-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:8205126",
@@ -2221,10 +2982,12 @@
       "source": "greenhouse",
       "postedAt": "2026-11-11T09:20:44-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:8260290",
@@ -2250,10 +3013,12 @@
       "source": "greenhouse",
       "postedAt": "2026-11-11T15:50:05-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:8268059",
@@ -2282,10 +3047,12 @@
       "source": "greenhouse",
       "postedAt": "2026-10-09T15:09:18-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:8282390",
@@ -2312,10 +3079,12 @@
       "source": "greenhouse",
       "postedAt": "2026-10-14T15:54:05-04:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:8332681",
@@ -2342,10 +3111,12 @@
       "source": "greenhouse",
       "postedAt": "2026-11-05T18:57:20-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:8332683",
@@ -2372,10 +3143,12 @@
       "source": "greenhouse",
       "postedAt": "2026-11-05T18:57:43-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:8448104",
@@ -2401,10 +3174,12 @@
       "source": "greenhouse",
       "postedAt": "2026-12-08T14:43:53-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:8464591",
@@ -2433,10 +3208,12 @@
       "source": "greenhouse",
       "postedAt": "2026-12-08T15:11:12-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "greenhouse:stripe:8485545",
@@ -2461,10 +3238,12 @@
       "source": "greenhouse",
       "postedAt": "2026-12-17T14:28:24-05:00",
       "firstSeen": "2026-12-18T06:05:28+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "lever:360learning:61f6ea5c-5ef1-4890-b1b9-1eee825680f3",
@@ -2487,10 +3266,12 @@
       "source": "lever",
       "postedAt": null,
       "firstSeen": "2026-12-18T06:11:51+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "lever:ellevationeducation:34a4c59b-112e-4889-9162-9b7cfc46f1cd",
@@ -2516,10 +3297,12 @@
       "source": "lever",
       "postedAt": null,
       "firstSeen": "2026-12-18T06:11:51+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "lever:life:ac316ab9-02a8-4410-92a4-17a394a39333",
@@ -2542,10 +3325,12 @@
       "source": "lever",
       "postedAt": null,
       "firstSeen": "2026-12-18T06:11:51+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "lever:life:bebe266c-9cd5-4bd5-a525-1e817a7585a9",
@@ -2568,10 +3353,12 @@
       "source": "lever",
       "postedAt": null,
       "firstSeen": "2026-12-18T06:11:51+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "lever:spiria:5c323c5d-8600-4c98-8ece-4a3e5d609292",
@@ -2594,10 +3381,12 @@
       "source": "lever",
       "postedAt": null,
       "firstSeen": "2026-12-18T06:11:51+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "lever:spiria:a245b5d3-4571-4349-8f57-78c5712008a6",
@@ -2622,10 +3411,12 @@
       "source": "lever",
       "postedAt": null,
       "firstSeen": "2026-12-18T06:11:51+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "lever:termgrid:1d06d128-233a-48c5-8d88-7ee136599db3",
@@ -2650,10 +3441,12 @@
       "source": "lever",
       "postedAt": null,
       "firstSeen": "2026-12-18T06:11:51+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "lever:termgrid:7e1b5745-d4c1-4642-8cb9-ca1a6ec545bd",
@@ -2676,10 +3469,12 @@
       "source": "lever",
       "postedAt": null,
       "firstSeen": "2026-12-18T06:11:51+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     },
     {
       "id": "lever:termgrid:9ebc9b6d-d0c2-4821-ae7d-aa34e55831ad",
@@ -2704,10 +3499,12 @@
       "source": "lever",
       "postedAt": null,
       "firstSeen": "2026-12-18T06:11:51+00:00",
-      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T07:29:42+00:00",
       "status": "active",
       "missingCount": 0,
-      "sample": false
+      "sample": false,
+      "sharedPage": false,
+      "market": "International"
     }
   ]
 }

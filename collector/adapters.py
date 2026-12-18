@@ -59,8 +59,30 @@ def ashby(board):
                 addresses.append(s.get('address') or {})
         yield dict(external_id=j['id'],title=j['title'],location='; '.join(dict.fromkeys(x for x in locations if x)),description=j.get('descriptionPlain') or j.get('descriptionHtml') or '',url=j.get('applyUrl') or j.get('jobUrl'),posted=j.get('publishedAt'),workplace=j.get('workplaceType') or ('Remote' if j.get('isRemote') is True else ''),employment=j.get('employmentType'),country='',addresses=addresses)
 
-def fetch(source,board,region='global'):
+def fetch(source,board,region='global',config=None):
     if source=='greenhouse': return list(greenhouse(board))
     if source=='lever': return list(lever(board,region))
     if source=='ashby': return list(ashby(board))
+    if source=='smartrecruiters':return list(smartrecruiters(board,(config or {}).get('country','')))
+    if source=='careerpage':
+        from .careerpages import careerpage
+        return careerpage(config or {})
     raise ValueError('Unsupported provider')
+
+def smartrecruiters(board, country=''):
+    from .classifier import is_design, COUNTRIES
+    base=f'https://api.smartrecruiters.com/v1/companies/{quote(board,safe="")}/postings'
+    offset=0
+    while True:
+        data=get_json(f'{base}?destination=PUBLIC&limit=100&offset={offset}'+('&country='+quote(country.lower()) if country else ''))
+        content=data['content']
+        for j in content:
+            if j.get('visibility','PUBLIC')!='PUBLIC' or not is_design(j.get('name','')):continue
+            loc=j.get('location') or {}; c=(loc.get('country') or '').upper()
+            location=loc.get('fullLocation') or ', '.join(x for x in [loc.get('city'),loc.get('region'),COUNTRIES.get(c,c)] if x)
+            work='Hybrid' if loc.get('hybrid') is True else 'Remote' if loc.get('remote') is True else ''
+            yield dict(external_id=j['id'],title=j['name'],location=location,description='',url=f'https://jobs.smartrecruiters.com/{quote(board,safe="")}/{quote(str(j["id"]),safe="")}',posted=j.get('releasedDate'),workplace=work,employment=(j.get('typeOfEmployment') or {}).get('label'),country=c,addresses=[])
+        offset+=len(content)
+        if offset>=data['totalFound']:break
+        if not content or offset>=10000:raise ValueError('Incomplete SmartRecruiters pagination')
+        time.sleep(0.4)

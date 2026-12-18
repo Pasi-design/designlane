@@ -1,10 +1,7 @@
-# MVP validation — December 18, 2026
-
-- npm test: 5 passing filter regression tests.
-- Python unittest: 6 passing collector regression tests (adapter payloads, eligibility, safe URLs, stale/closed lifecycle, duplicate removal).
+# Version 2 validation — December 18, 2026
+- Node filter tests: 8 passing, covering local-only versus eligible remote, unknown eligibility, dates, multitype work arrangements, saved and stale behavior.
+- Python collector tests: 13 passing, covering public API adapters, HTML card parsing, schema expiry, robots restrictions, unknown geography and duplicate handling.
 - Vite production build: successful.
-- Real collection: 34/34 configured public API boards returned successfully; 81 active unique records after classification and deduplication.
-- Chromium headless smoke tests: loaded real data, checked HTTPS direct application link, opened and closed details, switched to demo, selected Sri Lanka and remote (2 fictional eligible results), saved a role, checked saved view and persistence on reload, confirmed fictional applications are disabled, selected mobile filters, checked no horizontal page overflow at 320, 390, 768 and 1440 pixels. No browser JavaScript errors observed.
-- Visually inspected desktop and mobile renders.
-- Deployment workflow provided but not executed against a user-owned GitHub or Cloudflare account.
-- Individual application forms, all country/region combinations, and employer reuse terms have not been independently tested; confirm original postings and permissions before public launch.
+- Real source snapshot: 47 successful source checks, 94 active unique indexed design listings. 10 with Sri Lankan locations, three local-employer listings with role locations unconfirmed. Four remote matches for Sri Lanka.
+- Chromium smoke test: browse live data, both Sri Lanka shortcuts, unknown-location toggle, job details and direct HTTPS link, bookmark and saved view, date filter, layout widths 320/390/768/1440; no browser JS errors or horizontal overflow.
+- A company page listing being present does not independently prove that applications are still accepted. Job board coverage and permissions are limited. No GitHub or Cloudflare deployment was performed.

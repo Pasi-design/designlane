@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 COUNTRIES=json.loads((Path(__file__).resolve().parents[1]/'config/countries.json').read_text())
 ALIASES={**{v.lower():k for k,v in COUNTRIES.items() if len(v)>3 and k not in ('GE','TD','NE','ML','OM','JO','JE','IM','CG','CD')}, 'usa':'US','u.s.':'US','u.s.a.':'US','united states of america':'US','uk':'GB','u.k.':'GB','great britain':'GB','england':'GB','scotland':'GB','south korea':'KR','uae':'AE','czech republic':'CZ'}
 # Only explicit location labels; avoid guessing country from ambiguous names.
-CITIES={'colombo':'LK','london':'GB','san francisco':'US','new york':'US','seattle':'US','boston':'US','los angeles':'US','toronto':'CA','vancouver':'CA','berlin':'DE','munich':'DE','paris':'FR','amsterdam':'NL','dublin':'IE','sydney':'AU','melbourne':'AU','bengaluru':'IN','bangalore':'IN','mumbai':'IN','hyderabad':'IN','tokyo':'JP','dubai':'AE','singapore':'SG','stockholm':'SE','helsinki':'FI','copenhagen':'DK','lisbon':'PT','barcelona':'ES','madrid':'ES','zurich':'CH','tel aviv':'IL','warsaw':'PL','prague':'CZ'}
+CITIES={'colombo':'LK','nugegoda':'LK','bambalapitiya':'LK','piliyandala':'LK','kandy':'LK','galle':'LK','jaffna':'LK','negombo':'LK','malabe':'LK','moratuwa':'LK','port city':'LK','london':'GB','san francisco':'US','new york':'US','seattle':'US','boston':'US','los angeles':'US','toronto':'CA','vancouver':'CA','berlin':'DE','munich':'DE','paris':'FR','amsterdam':'NL','dublin':'IE','sydney':'AU','melbourne':'AU','bengaluru':'IN','bangalore':'IN','mumbai':'IN','hyderabad':'IN','tokyo':'JP','dubai':'AE','singapore':'SG','stockholm':'SE','helsinki':'FI','copenhagen':'DK','lisbon':'PT','barcelona':'ES','madrid':'ES','zurich':'CH','tel aviv':'IL','warsaw':'PL','prague':'CZ'}
 REGIONS={
  'APAC':'AU BN KH CN FJ HK IN ID JP KR LA LK MY MV MM MN NP NZ PK PH SG TW TH TL VN BD BT'.split(),
  'Europe':'AL AD AT BY BE BA BG HR CY CZ DK EE FI FR DE GR HU IS IE IT XK LV LI LT LU MT MD MC ME NL MK NO PL PT RO SM RS SK SI ES SE CH TR UA GB VA'.split(),
@@ -81,7 +81,8 @@ def normalize(raw, company, now):
         if c in COUNTRIES:codes.add(c)
         else:codes.update(countries_from(c))
     scope='Not specified'; eligible=[]; regions=[]; evidence=''
-    if work=='Remote':
+    work_options=list(dict.fromkeys([work]+[w for w in raw.get('workOptions',[]) if w in ('Remote','Hybrid','Onsite')]))
+    if 'Remote' in work_options:
         # A location on a remote posting is evidence of geographic scope, not work authorization.
         if re.search(r'\b(?:worldwide|work from anywhere|anywhere in the world|global remote|remote global)\b',loc,re.I) and not codes and not regions_from(loc):
             scope='Worldwide';evidence=loc
@@ -89,7 +90,7 @@ def normalize(raw, company, now):
             remote_parts=[part.strip() for part in loc.split(';') if re.search(r'\bremote\b',part,re.I)]
             remote_loc='; '.join(re.sub(r'^.*?(?=\bremote\b)', '', part, flags=re.I) for part in remote_parts) or loc
             remote_codes=set(countries_from(remote_loc,city=False))
-            if not remote_parts:remote_codes.update(codes)
+            if not remote_parts or raw.get('country')=='LK':remote_codes.update(codes)
             regions=regions_from(remote_loc)
             # Narrow explicit sentences in the description; never infer from generic benefits.
             matches=re.findall(r'\b(?:must (?:be based|reside|live)|only open to candidates|remote (?:work )?(?:only )?(?:within|in|from))\s+(?:in\s+|from\s+)?([^.!?;]{1,110})',desc,re.I)
@@ -107,4 +108,4 @@ def normalize(raw, company, now):
         if scope=='Worldwide' and re.search(r'\b(?:must (?:be based|reside|live)|only open to candidates|remote (?:work )?(?:only )?(?:within|in|from))\b',desc,re.I):
             scope='Not specified';evidence='Worldwide label with possible restrictions; verify posting'
     skills=[s for s in ['Figma','Prototyping','Wireframing','User research','Usability testing','Design systems','Interaction design','Accessibility','Visual design','HTML','CSS','Framer','Sketch'] if re.search(r'(?<!\w)'+re.escape(s)+r'(?!\w)',desc,re.I)]
-    return {'id':f"{company['source']}:{company['board']}:{raw['external_id']}",'sourceKey':f"{company['source']}:{company['board']}",'title':t,'company':company['company'],'location':loc,'countries':sorted(codes),'workplace':work,'remoteScope':scope,'eligibleCountries':eligible,'eligibleRegions':regions,'eligibilityEvidence':evidence,'seniority':seniority(t),'employment':plain(raw.get('employment')) or 'Not specified','skills':skills,'url':url,'source':company['source'],'postedAt':raw.get('posted') or None,'firstSeen':now,'verifiedAt':now,'status':'active','missingCount':0,'sample':False}
+    return {'id':f"{company['source']}:{company['board']}:{raw['external_id']}",'sourceKey':f"{company['source']}:{company['board']}",'title':t,'company':company['company'],'location':loc,'countries':sorted(codes),'workplace':work,'workOptions':work_options,'remoteScope':scope,'eligibleCountries':eligible,'eligibleRegions':regions,'eligibilityEvidence':evidence,'seniority':seniority(t),'employment':plain(raw.get('employment')) or 'Not specified','skills':skills,'url':url,'source':company['source'],'postedAt':raw.get('posted') or None,'firstSeen':now,'verifiedAt':now,'status':'active','missingCount':0,'sample':False,'sharedPage':bool(raw.get('sharedPage')),'market':company.get('market','International')}

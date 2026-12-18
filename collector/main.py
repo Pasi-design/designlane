@@ -22,11 +22,11 @@ def write(path,data):
 def collect_one(company, now):
     key=f"{company['source']}:{company['board']}"
     try:
-        raws=fetch(company['source'],company['board'],company.get('region','global'))
+        raws=fetch(company['source'],company['board'],company.get('region','global'),company)
         jobs=[j for raw in raws if (j:=normalize(raw,company,now))]
-        return key, jobs, dict(company=company['company'],source=company['source'],board=company['board'],status='ok',checkedAt=now,designJobs=len(jobs),totalPublished=len(raws))
+        return key, jobs, dict(company=company['company'],source=company['source'],board=company['board'],market=company.get('market','International'),url=company.get('url'),status='ok',checkedAt=now,designJobs=len(jobs),totalPublished=len(raws))
     except Exception as e:
-        return key,None,dict(company=company['company'],source=company['source'],board=company['board'],status='error',checkedAt=now,error=f'{type(e).__name__}: {str(e)[:220]}')
+        return key,None,dict(company=company['company'],source=company['source'],board=company['board'],market=company.get('market','International'),url=company.get('url'),status='error',checkedAt=now,error=f'{type(e).__name__}: {str(e)[:220]}')
 def merge(old, results, now):
     previous={j['id']:j for j in old if not j.get('sample')}
     out=dict(previous)
@@ -52,6 +52,7 @@ def merge(old, results, now):
         j.pop('duplicateOf',None)
         if j['status']=='closed':continue
         url=canonical_url(j['url'])
+        if j.get('sharedPage'):url=(url,j['company'],j['title'],j['location'])
         if url in urls:j['duplicateOf']=urls[url]
         else:urls[url]=j['id']
     return sorted(out.values(),key=lambda j:j['id'])

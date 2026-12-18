@@ -27,3 +27,19 @@ test('saved and stale behavior',()=>{
 test('remote scope does not accept every country',()=>{
  assert.equal(eligible(jobs.find(j=>j.id==='demo:5'),'LK'),false);
 });
+test('Sri Lanka quick filter distinguishes local roles from international remote eligibility',()=>{
+ const local=filterJobs(jobs,{...defaults,country:'LK',localOnly:true});
+ assert.deepEqual(local.map(j=>j.id).sort(),['demo:1','demo:4']);
+ assert.equal(filterJobs(jobs,{...defaults,country:'LK',workplace:'Remote'}).length,2);
+});
+test('date filters do not invent dates',()=>{
+ const fresh={...jobs[0],id:'recent',postedAt:new Date().toISOString(),verifiedAt:new Date().toISOString()};
+ const old={...jobs[0],id:'old',postedAt:'2020-01-01',verifiedAt:'2020-01-01'};
+ assert.deepEqual(filterJobs([fresh,old,jobs[0]],{...defaults,postedWithin:'7',verifiedWithin:'1'}).map(j=>j.id),['recent']);
+});
+test('multi-arrangement roles are eligible for remote and hybrid without assuming global access',()=>{
+ const role={...jobs[0],id:'multi',workplace:'Hybrid',workOptions:['Hybrid','Remote'],remoteScope:'Restricted',eligibleCountries:['LK'],countries:['LK']};
+ assert.equal(filterJobs([role],{...defaults,country:'LK',workplace:'Remote'}).length,1);
+ assert.equal(filterJobs([role],{...defaults,country:'US',workplace:'Remote'}).length,0);
+ assert.equal(filterJobs([role],{...defaults,country:'LK',workplace:'Hybrid'}).length,1);
+});

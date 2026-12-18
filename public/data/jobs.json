@@ -1,0 +1,2713 @@
+{
+  "version": 1,
+  "mode": "live",
+  "collectedAt": "2026-12-18T06:11:51+00:00",
+  "successfulSources": 34,
+  "configuredSources": 34,
+  "sources": [
+    {
+      "company": "Figma",
+      "source": "greenhouse",
+      "board": "figma",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 9,
+      "totalPublished": 155
+    },
+    {
+      "company": "Notion",
+      "source": "ashby",
+      "board": "notion",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 1,
+      "totalPublished": 172
+    },
+    {
+      "company": "Linear",
+      "source": "ashby",
+      "board": "linear",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 3,
+      "totalPublished": 32
+    },
+    {
+      "company": "Vercel",
+      "source": "greenhouse",
+      "board": "vercel",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 0,
+      "totalPublished": 83
+    },
+    {
+      "company": "Stripe",
+      "source": "greenhouse",
+      "board": "stripe",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 14,
+      "totalPublished": 742
+    },
+    {
+      "company": "Airbnb",
+      "source": "greenhouse",
+      "board": "airbnb",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 1,
+      "totalPublished": 181
+    },
+    {
+      "company": "Dropbox",
+      "source": "greenhouse",
+      "board": "dropbox",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 2,
+      "totalPublished": 85
+    },
+    {
+      "company": "Duolingo",
+      "source": "greenhouse",
+      "board": "duolingo",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 4,
+      "totalPublished": 61
+    },
+    {
+      "company": "Discord",
+      "source": "greenhouse",
+      "board": "discord",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 2,
+      "totalPublished": 24
+    },
+    {
+      "company": "Webflow",
+      "source": "greenhouse",
+      "board": "webflow",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 0,
+      "totalPublished": 0
+    },
+    {
+      "company": "Cloudflare",
+      "source": "greenhouse",
+      "board": "cloudflare",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 0,
+      "totalPublished": 558
+    },
+    {
+      "company": "GitLab",
+      "source": "greenhouse",
+      "board": "gitlab",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 0,
+      "totalPublished": 234
+    },
+    {
+      "company": "Gusto",
+      "source": "greenhouse",
+      "board": "gusto",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 2,
+      "totalPublished": 79
+    },
+    {
+      "company": "Twitch",
+      "source": "greenhouse",
+      "board": "twitch",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 0,
+      "totalPublished": 41
+    },
+    {
+      "company": "Lyft",
+      "source": "greenhouse",
+      "board": "lyft",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 2,
+      "totalPublished": 148
+    },
+    {
+      "company": "Ramp",
+      "source": "ashby",
+      "board": "ramp",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 4,
+      "totalPublished": 183
+    },
+    {
+      "company": "Mercury",
+      "source": "greenhouse",
+      "board": "mercury",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 5,
+      "totalPublished": 62
+    },
+    {
+      "company": "Brex",
+      "source": "greenhouse",
+      "board": "brex",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 4,
+      "totalPublished": 274
+    },
+    {
+      "company": "Deel",
+      "source": "ashby",
+      "board": "deel",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 0,
+      "totalPublished": 0
+    },
+    {
+      "company": "Calendly",
+      "source": "greenhouse",
+      "board": "calendly",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 0,
+      "totalPublished": 2
+    },
+    {
+      "company": "Coinbase",
+      "source": "greenhouse",
+      "board": "coinbase",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 6,
+      "totalPublished": 223
+    },
+    {
+      "company": "Faire",
+      "source": "greenhouse",
+      "board": "faire",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 2,
+      "totalPublished": 64
+    },
+    {
+      "company": "Hightouch",
+      "source": "ashby",
+      "board": "hightouch",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 0,
+      "totalPublished": 1
+    },
+    {
+      "company": "OpenAI",
+      "source": "ashby",
+      "board": "openai",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 5,
+      "totalPublished": 890
+    },
+    {
+      "company": "Anthropic",
+      "source": "greenhouse",
+      "board": "anthropic",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 2,
+      "totalPublished": 720
+    },
+    {
+      "company": "Perplexity",
+      "source": "ashby",
+      "board": "perplexity",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 4,
+      "totalPublished": 151
+    },
+    {
+      "company": "Wealthsimple",
+      "source": "lever",
+      "board": "wealthsimple",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 0,
+      "totalPublished": 0
+    },
+    {
+      "company": "Spotify",
+      "source": "lever",
+      "board": "spotify",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 0,
+      "totalPublished": 0
+    },
+    {
+      "company": "360Learning",
+      "source": "lever",
+      "board": "360learning",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 1,
+      "totalPublished": 40
+    },
+    {
+      "company": "Termgrid",
+      "source": "lever",
+      "board": "termgrid",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 3,
+      "totalPublished": 6
+    },
+    {
+      "company": "Spiria",
+      "source": "lever",
+      "board": "spiria",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 2,
+      "totalPublished": 4
+    },
+    {
+      "company": "Ellevation Education",
+      "source": "lever",
+      "board": "ellevationeducation",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 1,
+      "totalPublished": 4
+    },
+    {
+      "company": "Life.Church",
+      "source": "lever",
+      "board": "life",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 2,
+      "totalPublished": 35
+    },
+    {
+      "company": "Moneybox",
+      "source": "lever",
+      "board": "moneyboxapp",
+      "status": "ok",
+      "checkedAt": "2026-12-18T06:11:51+00:00",
+      "designJobs": 0,
+      "totalPublished": 0
+    }
+  ],
+  "jobs": [
+    {
+      "id": "ashby:linear:a264869e-f058-487c-ab7f-9b77dffa427c",
+      "sourceKey": "ashby:linear",
+      "title": "Senior / Staff Product Designer",
+      "company": "Linear",
+      "location": "North America",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [
+        "North America"
+      ],
+      "eligibilityEvidence": "North America",
+      "seniority": "Lead / Staff",
+      "employment": "FullTime",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "HTML",
+        "CSS"
+      ],
+      "url": "https://jobs.ashbyhq.com/linear/a264869e-f058-487c-ab7f-9b77dffa427c/application",
+      "source": "ashby",
+      "postedAt": "2026-04-23T21:39:39.618+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:linear:ba8a41d2-4198-481a-a7f4-e09c5364ff7f",
+      "sourceKey": "ashby:linear",
+      "title": "Senior / Staff Product Designer",
+      "company": "Linear",
+      "location": "Europe",
+      "countries": [],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [],
+      "eligibleRegions": [
+        "Europe"
+      ],
+      "eligibilityEvidence": "Europe",
+      "seniority": "Lead / Staff",
+      "employment": "FullTime",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "HTML",
+        "CSS"
+      ],
+      "url": "https://jobs.ashbyhq.com/linear/ba8a41d2-4198-481a-a7f4-e09c5364ff7f/application",
+      "source": "ashby",
+      "postedAt": "2026-12-05T00:49:36.634+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:linear:eac7f181-d658-4943-9430-51bae2bcd110",
+      "sourceKey": "ashby:linear",
+      "title": "Mobile Product Designer",
+      "company": "Linear",
+      "location": "North America",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [
+        "North America"
+      ],
+      "eligibilityEvidence": "North America",
+      "seniority": "Not specified",
+      "employment": "FullTime",
+      "skills": [
+        "Figma",
+        "Prototyping"
+      ],
+      "url": "https://jobs.ashbyhq.com/linear/eac7f181-d658-4943-9430-51bae2bcd110/application",
+      "source": "ashby",
+      "postedAt": "2026-08-03T19:57:33.020+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:notion:ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
+      "sourceKey": "ashby:notion",
+      "title": "Product Design Intern (Summer 2027)",
+      "company": "Notion",
+      "location": "New York, New York",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Internship",
+      "employment": "Intern",
+      "skills": [
+        "Figma",
+        "Visual design",
+        "HTML",
+        "CSS"
+      ],
+      "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9/application",
+      "source": "ashby",
+      "postedAt": "2026-11-10T19:08:59.709+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:openai:3813977e-5940-456d-bf5a-16efcdc3a6dc",
+      "sourceKey": "ashby:openai",
+      "title": "Product Designer, Payments",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "FullTime",
+      "skills": [
+        "User research",
+        "Design systems",
+        "Interaction design"
+      ],
+      "url": "https://jobs.ashbyhq.com/openai/3813977e-5940-456d-bf5a-16efcdc3a6dc/application",
+      "source": "ashby",
+      "postedAt": "2026-08-06T17:31:18.776+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:openai:3874db80-f3ec-4dd1-8d56-6441e8f7299d",
+      "sourceKey": "ashby:openai",
+      "title": "Product Designer, People Innovation Labs",
+      "company": "OpenAI",
+      "location": "San Francisco; New York City",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Onsite",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "FullTime",
+      "skills": [
+        "User research",
+        "Interaction design"
+      ],
+      "url": "https://jobs.ashbyhq.com/openai/3874db80-f3ec-4dd1-8d56-6441e8f7299d/application",
+      "source": "ashby",
+      "postedAt": "2026-10-21T19:54:03.629+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:openai:3d71df2d-7d19-4ca9-97c4-b361c8a362f9",
+      "sourceKey": "ashby:openai",
+      "title": "Product Designer, Growth",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "FullTime",
+      "skills": [
+        "Interaction design"
+      ],
+      "url": "https://jobs.ashbyhq.com/openai/3d71df2d-7d19-4ca9-97c4-b361c8a362f9/application",
+      "source": "ashby",
+      "postedAt": "2026-10-23T01:31:14.260+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:openai:760746bd-8d4c-4972-9b59-4beefae05c8c",
+      "sourceKey": "ashby:openai",
+      "title": "Product Design Lead",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "FullTime",
+      "skills": [
+        "Prototyping",
+        "Accessibility"
+      ],
+      "url": "https://jobs.ashbyhq.com/openai/760746bd-8d4c-4972-9b59-4beefae05c8c/application",
+      "source": "ashby",
+      "postedAt": "2026-12-16T18:34:51.758+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:openai:919b3666-14c2-4c70-b28c-7a49fedc418e",
+      "sourceKey": "ashby:openai",
+      "title": "Product Designer, Advertiser Experiences",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "FullTime",
+      "skills": [
+        "Interaction design"
+      ],
+      "url": "https://jobs.ashbyhq.com/openai/919b3666-14c2-4c70-b28c-7a49fedc418e/application",
+      "source": "ashby",
+      "postedAt": "2026-11-19T17:38:47.691+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:perplexity:1354f2e8-56c8-4a66-81f8-eb5d5b944506",
+      "sourceKey": "ashby:perplexity",
+      "title": "Lead Product Designer, Mobile (Native & Mobile)",
+      "company": "Perplexity",
+      "location": "San Francisco; New York City",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "FullTime",
+      "skills": [
+        "Prototyping"
+      ],
+      "url": "https://jobs.ashbyhq.com/Perplexity/1354f2e8-56c8-4a66-81f8-eb5d5b944506/application",
+      "source": "ashby",
+      "postedAt": "2026-11-12T23:29:45.831+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:perplexity:14a45e74-9cde-4622-8172-1b6968810802",
+      "sourceKey": "ashby:perplexity",
+      "title": "Lead Product Designer, Growth (Mobile)",
+      "company": "Perplexity",
+      "location": "San Francisco; New York City",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "FullTime",
+      "skills": [
+        "Prototyping",
+        "Visual design"
+      ],
+      "url": "https://jobs.ashbyhq.com/Perplexity/14a45e74-9cde-4622-8172-1b6968810802/application",
+      "source": "ashby",
+      "postedAt": "2026-11-12T23:29:47.575+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:perplexity:74a5eaeb-0a4b-412b-ac3a-ad73403b3fb7",
+      "sourceKey": "ashby:perplexity",
+      "title": "Lead Product Designer, Growth",
+      "company": "Perplexity",
+      "location": "San Francisco; New York City",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "FullTime",
+      "skills": [
+        "Prototyping"
+      ],
+      "url": "https://jobs.ashbyhq.com/Perplexity/74a5eaeb-0a4b-412b-ac3a-ad73403b3fb7/application",
+      "source": "ashby",
+      "postedAt": "2026-09-02T16:37:40.891+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:perplexity:9ce0fef8-7ead-4c0d-a71e-433bdd5b4d82",
+      "sourceKey": "ashby:perplexity",
+      "title": "Lead Product Designer, Enterprise",
+      "company": "Perplexity",
+      "location": "San Francisco; New York City",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "FullTime",
+      "skills": [
+        "Figma",
+        "Prototyping"
+      ],
+      "url": "https://jobs.ashbyhq.com/Perplexity/9ce0fef8-7ead-4c0d-a71e-433bdd5b4d82/application",
+      "source": "ashby",
+      "postedAt": "2026-09-02T16:37:43.421+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:ramp:78b98c66-af59-4fa8-a5ae-d8af8d737976",
+      "sourceKey": "ashby:ramp",
+      "title": "Director, Product Design",
+      "company": "Ramp",
+      "location": "New York, NY (HQ)",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "FullTime",
+      "skills": [
+        "Interaction design"
+      ],
+      "url": "https://jobs.ashbyhq.com/ramp/78b98c66-af59-4fa8-a5ae-d8af8d737976/application",
+      "source": "ashby",
+      "postedAt": "2026-06-08T20:49:17.168+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:ramp:b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9",
+      "sourceKey": "ashby:ramp",
+      "title": "Senior Design Systems Engineer",
+      "company": "Ramp",
+      "location": "Remote (US); San Francisco, CA; New York, NY (HQ)",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote (US)",
+      "seniority": "Senior",
+      "employment": "FullTime",
+      "skills": [
+        "Figma",
+        "Design systems",
+        "Interaction design",
+        "Accessibility",
+        "HTML",
+        "CSS"
+      ],
+      "url": "https://jobs.ashbyhq.com/ramp/b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9/application",
+      "source": "ashby",
+      "postedAt": "2026-11-12T20:01:54.072+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:ramp:baa94095-c976-46d0-8d18-25a951950714",
+      "sourceKey": "ashby:ramp",
+      "title": "Principal Product Designer, Design Systems Lead",
+      "company": "Ramp",
+      "location": "New York, NY (HQ); San Francisco, CA; Remote (US)",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote (US)",
+      "seniority": "Lead / Staff",
+      "employment": "FullTime",
+      "skills": [
+        "Prototyping",
+        "Design systems",
+        "Interaction design",
+        "Accessibility"
+      ],
+      "url": "https://jobs.ashbyhq.com/ramp/baa94095-c976-46d0-8d18-25a951950714/application",
+      "source": "ashby",
+      "postedAt": "2026-09-30T16:00:23.869+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "ashby:ramp:eca54d0e-232a-4c3e-bfcc-d6c6add393f5",
+      "sourceKey": "ashby:ramp",
+      "title": "Product Designer",
+      "company": "Ramp",
+      "location": "New York, NY (HQ)",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "FullTime",
+      "skills": [
+        "Figma",
+        "Design systems",
+        "Interaction design"
+      ],
+      "url": "https://jobs.ashbyhq.com/ramp/eca54d0e-232a-4c3e-bfcc-d6c6add393f5/application",
+      "source": "ashby",
+      "postedAt": "2026-02-09T20:22:43.425+00:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:airbnb:8121074",
+      "sourceKey": "greenhouse:airbnb",
+      "title": "Staff Experience Designer, International",
+      "company": "Airbnb",
+      "location": "Singapore",
+      "countries": [
+        "SG"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Design systems",
+        "Interaction design",
+        "Accessibility",
+        "Visual design"
+      ],
+      "url": "https://careers.airbnb.com/positions/8121074?gh_jid=8121074",
+      "source": "greenhouse",
+      "postedAt": "2026-08-11T04:20:47-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:anthropic:5152817008",
+      "sourceKey": "greenhouse:anthropic",
+      "title": "Product Designer",
+      "company": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "HTML",
+        "CSS"
+      ],
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5152817008",
+      "source": "greenhouse",
+      "postedAt": "2026-03-14T16:42:09-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:anthropic:5446776008",
+      "sourceKey": "greenhouse:anthropic",
+      "title": "Product Designer, Growth",
+      "company": "Anthropic",
+      "location": "New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote-Friendly (Travel Required), United States",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "HTML",
+        "CSS"
+      ],
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446776008",
+      "source": "greenhouse",
+      "postedAt": "2026-10-08T23:12:41-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:brex:8616214002",
+      "sourceKey": "greenhouse:brex",
+      "title": "Staff Product Designer, AI",
+      "company": "Brex",
+      "location": "San Francisco, California, United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [],
+      "url": "https://www.brex.com/careers/8616214002?gh_jid=8616214002",
+      "source": "greenhouse",
+      "postedAt": "2026-07-08T17:32:08-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:brex:8777938002",
+      "sourceKey": "greenhouse:brex",
+      "title": "Staff Product Designer",
+      "company": "Brex",
+      "location": "New York, New York, United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Figma"
+      ],
+      "url": "https://www.brex.com/careers/8777938002?gh_jid=8777938002",
+      "source": "greenhouse",
+      "postedAt": "2026-09-02T13:28:19-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:brex:8777949002",
+      "sourceKey": "greenhouse:brex",
+      "title": "Staff Product Designer",
+      "company": "Brex",
+      "location": "San Francisco, California, United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Figma"
+      ],
+      "url": "https://www.brex.com/careers/8777949002?gh_jid=8777949002",
+      "source": "greenhouse",
+      "postedAt": "2026-09-02T13:29:01-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:brex:8777953002",
+      "sourceKey": "greenhouse:brex",
+      "title": "Staff Product Designer",
+      "company": "Brex",
+      "location": "Seattle, Washington, United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Figma"
+      ],
+      "url": "https://www.brex.com/careers/8777953002?gh_jid=8777953002",
+      "source": "greenhouse",
+      "postedAt": "2026-09-02T13:30:02-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:coinbase:8114474",
+      "sourceKey": "greenhouse:coinbase",
+      "title": "Senior Product Designer, Coinbase One",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote - USA",
+      "seniority": "Senior",
+      "employment": "Not specified",
+      "skills": [],
+      "url": "https://www.coinbase.com/careers/positions/8114474?gh_jid=8114474",
+      "source": "greenhouse",
+      "postedAt": "2026-08-07T13:26:58-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:coinbase:8280149",
+      "sourceKey": "greenhouse:coinbase",
+      "title": "Senior Product Designer, Platform",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote - USA",
+      "seniority": "Senior",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "Interaction design",
+        "Visual design"
+      ],
+      "url": "https://www.coinbase.com/careers/positions/8280149?gh_jid=8280149",
+      "source": "greenhouse",
+      "postedAt": "2026-10-14T14:15:44-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:coinbase:8301285",
+      "sourceKey": "greenhouse:coinbase",
+      "title": "Senior Product Designer, Developer Foundations",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote - USA",
+      "seniority": "Senior",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "User research",
+        "Usability testing"
+      ],
+      "url": "https://www.coinbase.com/careers/positions/8301285?gh_jid=8301285",
+      "source": "greenhouse",
+      "postedAt": "2026-10-19T13:38:54-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:coinbase:8397873",
+      "sourceKey": "greenhouse:coinbase",
+      "title": "Staff Product Designer, Onchain Yield & Investments",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote - USA",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "Interaction design"
+      ],
+      "url": "https://www.coinbase.com/careers/positions/8397873?gh_jid=8397873",
+      "source": "greenhouse",
+      "postedAt": "2026-11-18T13:07:40-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:coinbase:8407169",
+      "sourceKey": "greenhouse:coinbase",
+      "title": "Senior Product Designer, Prediction Markets",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote - USA",
+      "seniority": "Senior",
+      "employment": "Not specified",
+      "skills": [],
+      "url": "https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169",
+      "source": "greenhouse",
+      "postedAt": "2026-11-28T18:52:19-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:coinbase:8439583",
+      "sourceKey": "greenhouse:coinbase",
+      "title": "Staff Product Designer, Equities & Options",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote - USA",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "Interaction design"
+      ],
+      "url": "https://www.coinbase.com/careers/positions/8439583?gh_jid=8439583",
+      "source": "greenhouse",
+      "postedAt": "2026-12-03T13:44:32-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:discord:8731898002",
+      "sourceKey": "greenhouse:discord",
+      "title": "Senior Product Designer, Consumer Revenue",
+      "company": "Discord",
+      "location": "San Francisco Bay Area",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Senior",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "Interaction design"
+      ],
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8731898002",
+      "source": "greenhouse",
+      "postedAt": "2026-08-20T10:43:52-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:discord:8871293002",
+      "sourceKey": "greenhouse:discord",
+      "title": "Director of User Experience (UX) Research",
+      "company": "Discord",
+      "location": "San Francisco, CA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [],
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8871293002",
+      "source": "greenhouse",
+      "postedAt": "2026-11-25T11:12:13-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:dropbox:8417461",
+      "sourceKey": "greenhouse:dropbox",
+      "title": "Director of Product Design",
+      "company": "Dropbox",
+      "location": "Remote - US: Select locations",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote - US: Select locations",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Design systems"
+      ],
+      "url": "https://jobs.dropbox.com/listing/8417461?gh_jid=8417461",
+      "source": "greenhouse",
+      "postedAt": "2026-12-07T20:32:20-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:dropbox:8417464",
+      "sourceKey": "greenhouse:dropbox",
+      "title": "Director of Product Design",
+      "company": "Dropbox",
+      "location": "Remote - Canada: Select locations",
+      "countries": [
+        "CA"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "CA"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote - Canada: Select locations",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Design systems"
+      ],
+      "url": "https://jobs.dropbox.com/listing/8417464?gh_jid=8417464",
+      "source": "greenhouse",
+      "postedAt": "2026-12-07T20:32:22-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:duolingo:8489189002",
+      "sourceKey": "greenhouse:duolingo",
+      "title": "Senior Product Designer",
+      "company": "Duolingo",
+      "location": "New York, NY; Pittsburgh, PA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Senior",
+      "employment": "Not specified",
+      "skills": [
+        "Visual design"
+      ],
+      "url": "https://careers.duolingo.com/jobs/8489189002?gh_jid=8489189002",
+      "source": "greenhouse",
+      "postedAt": "2026-04-01T09:55:33-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:duolingo:8675713002",
+      "sourceKey": "greenhouse:duolingo",
+      "title": "Senior Product Designer",
+      "company": "Duolingo",
+      "location": "Beijing, China",
+      "countries": [
+        "CN"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Senior",
+      "employment": "Not specified",
+      "skills": [
+        "Visual design"
+      ],
+      "url": "https://careers.duolingo.com/jobs/8675713002?gh_jid=8675713002",
+      "source": "greenhouse",
+      "postedAt": "2026-08-04T09:42:33-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:duolingo:8729596002",
+      "sourceKey": "greenhouse:duolingo",
+      "title": "Staff Product Designer, Monetization",
+      "company": "Duolingo",
+      "location": "New York, NY; Pittsburgh, PA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [],
+      "url": "https://careers.duolingo.com/jobs/8729596002?gh_jid=8729596002",
+      "source": "greenhouse",
+      "postedAt": "2026-08-25T09:49:33-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:duolingo:8979122002",
+      "sourceKey": "greenhouse:duolingo",
+      "title": "Director of Product Design",
+      "company": "Duolingo",
+      "location": "New York, NY; Pittsburgh, PA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Visual design"
+      ],
+      "url": "https://careers.duolingo.com/jobs/8979122002?gh_jid=8979122002",
+      "source": "greenhouse",
+      "postedAt": "2026-12-09T14:11:17-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:faire:8445628002",
+      "sourceKey": "greenhouse:faire",
+      "title": "Staff Product Designer",
+      "company": "Faire",
+      "location": "New York City, NY; San Francisco, CA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "Design systems",
+        "Interaction design",
+        "Accessibility"
+      ],
+      "url": "https://boards.greenhouse.io/faire/jobs/8445628002?gh_jid=8445628002",
+      "source": "greenhouse",
+      "postedAt": "2026-03-02T18:38:24-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:faire:8940599002",
+      "sourceKey": "greenhouse:faire",
+      "title": "Staff Product Designer, Financial Products",
+      "company": "Faire",
+      "location": "New York City, NY; San Francisco, CA",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "Interaction design",
+        "Accessibility"
+      ],
+      "url": "https://boards.greenhouse.io/faire/jobs/8940599002?gh_jid=8940599002",
+      "source": "greenhouse",
+      "postedAt": "2026-11-12T19:04:41-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:figma:5711913004",
+      "sourceKey": "greenhouse:figma",
+      "title": "Product Designer, AI Models",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Figma"
+      ],
+      "url": "https://boards.greenhouse.io/figma/jobs/5711913004?gh_jid=5711913004",
+      "source": "greenhouse",
+      "postedAt": "2025-11-21T11:05:35-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:figma:6126976004",
+      "sourceKey": "greenhouse:figma",
+      "title": "Product Designer, CMS",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Figma"
+      ],
+      "url": "https://boards.greenhouse.io/figma/jobs/6126976004?gh_jid=6126976004",
+      "source": "greenhouse",
+      "postedAt": "2026-07-29T12:33:52-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:figma:6180005004",
+      "sourceKey": "greenhouse:figma",
+      "title": "Product Design Intern (2027)",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Internship",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "Design systems",
+        "Interaction design",
+        "Visual design"
+      ],
+      "url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004",
+      "source": "greenhouse",
+      "postedAt": "2026-09-14T13:36:15-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:figma:6201114004",
+      "sourceKey": "greenhouse:figma",
+      "title": "Director, Product Design - AI & Context",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Design systems"
+      ],
+      "url": "https://boards.greenhouse.io/figma/jobs/6201114004?gh_jid=6201114004",
+      "source": "greenhouse",
+      "postedAt": "2026-09-22T19:04:41-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:figma:6231027004",
+      "sourceKey": "greenhouse:figma",
+      "title": "Product Designer, Core Experience",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "User research",
+        "Interaction design"
+      ],
+      "url": "https://boards.greenhouse.io/figma/jobs/6231027004?gh_jid=6231027004",
+      "source": "greenhouse",
+      "postedAt": "2026-10-26T10:48:17-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:figma:6247174004",
+      "sourceKey": "greenhouse:figma",
+      "title": "Product Designer - Figma Weave (Tel Aviv, Israel)",
+      "company": "Figma",
+      "location": "Tel Aviv, Israel",
+      "countries": [
+        "IL"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "HTML",
+        "CSS"
+      ],
+      "url": "https://boards.greenhouse.io/figma/jobs/6247174004?gh_jid=6247174004",
+      "source": "greenhouse",
+      "postedAt": "2026-11-10T04:48:39-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:figma:6251104004",
+      "sourceKey": "greenhouse:figma",
+      "title": "Product Designer, Growth",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "Interaction design"
+      ],
+      "url": "https://boards.greenhouse.io/figma/jobs/6251104004?gh_jid=6251104004",
+      "source": "greenhouse",
+      "postedAt": "2026-11-16T15:10:26-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:figma:6251950004",
+      "sourceKey": "greenhouse:figma",
+      "title": "Director, Product Design - Systems & Infrastructure",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Design systems"
+      ],
+      "url": "https://boards.greenhouse.io/figma/jobs/6251950004?gh_jid=6251950004",
+      "source": "greenhouse",
+      "postedAt": "2026-11-16T11:08:09-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:figma:6282422004",
+      "sourceKey": "greenhouse:figma",
+      "title": "Product Designer, FigJam",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "User research",
+        "Interaction design"
+      ],
+      "url": "https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004",
+      "source": "greenhouse",
+      "postedAt": "2026-12-10T15:38:59-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:gusto:6625049",
+      "sourceKey": "greenhouse:gusto",
+      "title": "Senior Staff Product Designer, Finance",
+      "company": "Gusto",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping"
+      ],
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/6625049",
+      "source": "greenhouse",
+      "postedAt": "2025-08-04T19:55:29-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:gusto:8281363",
+      "sourceKey": "greenhouse:gusto",
+      "title": "Staff Product Designer, Consumer Banking",
+      "company": "Gusto",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [],
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8281363",
+      "source": "greenhouse",
+      "postedAt": "2026-10-15T12:16:07-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:lyft:8797069002",
+      "sourceKey": "greenhouse:lyft",
+      "title": "UX Research Intern (Summer 2027)",
+      "company": "Lyft",
+      "location": "Toronto, Canada",
+      "countries": [
+        "CA"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Internship",
+      "employment": "Not specified",
+      "skills": [
+        "Wireframing",
+        "Usability testing"
+      ],
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002",
+      "source": "greenhouse",
+      "postedAt": "2026-09-11T13:50:25-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:lyft:8908003002",
+      "sourceKey": "greenhouse:lyft",
+      "title": "Senior Product Designer, Mapping",
+      "company": "Lyft",
+      "location": "Toronto, Canada",
+      "countries": [
+        "CA"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Senior",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "Accessibility",
+        "Visual design"
+      ],
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8908003002?gh_jid=8908003002",
+      "source": "greenhouse",
+      "postedAt": "2026-10-23T17:24:26-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:mercury:6143552004",
+      "sourceKey": "greenhouse:mercury",
+      "title": "Senior Product Designer - Cards & Credit",
+      "company": "Mercury",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "CA",
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote within Canada or United States",
+      "seniority": "Senior",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "Interaction design",
+        "Visual design"
+      ],
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6143552004",
+      "source": "greenhouse",
+      "postedAt": "2026-08-13T21:16:04-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:mercury:6236623004",
+      "sourceKey": "greenhouse:mercury",
+      "title": "Senior Product Design Manager - Business Banking & Investments",
+      "company": "Mercury",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "CA",
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote within Canada or United States",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "Interaction design",
+        "Visual design",
+        "Sketch"
+      ],
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6236623004",
+      "source": "greenhouse",
+      "postedAt": "2026-10-27T16:30:51-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:mercury:6273729004",
+      "sourceKey": "greenhouse:mercury",
+      "title": "Senior Product Designer - Personal Banking",
+      "company": "Mercury",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "CA",
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote within Canada or United States",
+      "seniority": "Senior",
+      "employment": "Not specified",
+      "skills": [
+        "Visual design"
+      ],
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6273729004",
+      "source": "greenhouse",
+      "postedAt": "2026-12-11T11:21:52-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:mercury:6283895004",
+      "sourceKey": "greenhouse:mercury",
+      "title": "Senior Product Designer - Invoicing",
+      "company": "Mercury",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "CA",
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote within Canada or United States",
+      "seniority": "Senior",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping"
+      ],
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6283895004",
+      "source": "greenhouse",
+      "postedAt": "2026-12-08T14:20:59-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:mercury:6291979004",
+      "sourceKey": "greenhouse:mercury",
+      "title": "Staff Product Designer - Personal Banking",
+      "company": "Mercury",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "CA",
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote within Canada or United States",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Visual design"
+      ],
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6291979004",
+      "source": "greenhouse",
+      "postedAt": "2026-12-15T10:19:28-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:7202630",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Staff Product Designer, Link",
+      "company": "Stripe",
+      "location": "NYC",
+      "countries": [],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "Design systems",
+        "Interaction design",
+        "Visual design"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=7202630",
+      "source": "greenhouse",
+      "postedAt": "2025-09-26T11:40:08-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:7954207",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Product Designer, Internal Tools",
+      "company": "Stripe",
+      "location": "US / Canada",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "Design systems",
+        "Interaction design"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=7954207",
+      "source": "greenhouse",
+      "postedAt": "2026-05-29T11:48:35-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:7980578",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Product Designer - Dashboard",
+      "company": "Stripe",
+      "location": "US / Canada",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=7980578",
+      "source": "greenhouse",
+      "postedAt": "2026-06-04T14:34:56-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:8031782",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Staff Product Designer, Risk",
+      "company": "Stripe",
+      "location": "US Remote",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [],
+      "url": "https://stripe.com/jobs/search?gh_jid=8031782",
+      "source": "greenhouse",
+      "postedAt": "2026-07-08T12:24:52-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:8165259",
+      "sourceKey": "greenhouse:stripe",
+      "title": "UX Research Manager, Payments",
+      "company": "Stripe",
+      "location": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "User research"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8165259",
+      "source": "greenhouse",
+      "postedAt": "2026-09-01T08:11:08-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:8205126",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Product Designer, Treasury",
+      "company": "Stripe",
+      "location": "US / Canada",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "Interaction design",
+        "Visual design"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8205126",
+      "source": "greenhouse",
+      "postedAt": "2026-11-11T09:20:44-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:8260290",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Product Design Manager, Treasury",
+      "company": "Stripe",
+      "location": "US",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Interaction design",
+        "Visual design"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8260290",
+      "source": "greenhouse",
+      "postedAt": "2026-11-11T15:50:05-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:8268059",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Staff Product Designer, Checkout",
+      "company": "Stripe",
+      "location": "US / Canada",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Lead / Staff",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "Design systems",
+        "Interaction design",
+        "Visual design"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8268059",
+      "source": "greenhouse",
+      "postedAt": "2026-10-09T15:09:18-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:8282390",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Product Designer, Terminal",
+      "company": "Stripe",
+      "location": "US Remote",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "User research",
+        "Design systems"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8282390",
+      "source": "greenhouse",
+      "postedAt": "2026-10-14T15:54:05-04:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:8332681",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Product Design Intern",
+      "company": "Stripe",
+      "location": "San Francisco, Seattle, New York City",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Internship",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Interaction design",
+        "Visual design"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+      "source": "greenhouse",
+      "postedAt": "2026-11-05T18:57:20-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:8332683",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Product Design Intern",
+      "company": "Stripe",
+      "location": "Toronto",
+      "countries": [
+        "CA"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Internship",
+      "employment": "Not specified",
+      "skills": [
+        "Figma",
+        "Interaction design",
+        "Visual design"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+      "source": "greenhouse",
+      "postedAt": "2026-11-05T18:57:43-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:8448104",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Product Designer, Revenue",
+      "company": "Stripe",
+      "location": "US / Canada",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Visual design"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8448104",
+      "source": "greenhouse",
+      "postedAt": "2026-12-08T14:43:53-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:8464591",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Product Designer, Design AI",
+      "company": "Stripe",
+      "location": "US / Canada",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Prototyping",
+        "Design systems",
+        "Interaction design",
+        "Accessibility"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8464591",
+      "source": "greenhouse",
+      "postedAt": "2026-12-08T15:11:12-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "greenhouse:stripe:8485545",
+      "sourceKey": "greenhouse:stripe",
+      "title": "Product Designer, Revenue",
+      "company": "Stripe",
+      "location": "United States",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Not specified",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Not specified",
+      "skills": [
+        "Visual design"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8485545",
+      "source": "greenhouse",
+      "postedAt": "2026-12-17T14:28:24-05:00",
+      "firstSeen": "2026-12-18T06:05:28+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "lever:360learning:61f6ea5c-5ef1-4890-b1b9-1eee825680f3",
+      "sourceKey": "lever:360learning",
+      "title": "Product Designer",
+      "company": "360Learning",
+      "location": "Paris, Remote",
+      "countries": [
+        "FR"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Full Time",
+      "skills": [],
+      "url": "https://jobs.lever.co/360learning/61f6ea5c-5ef1-4890-b1b9-1eee825680f3/apply",
+      "source": "lever",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "lever:ellevationeducation:34a4c59b-112e-4889-9162-9b7cfc46f1cd",
+      "sourceKey": "lever:ellevationeducation",
+      "title": "Product Designer II",
+      "company": "Ellevation Education",
+      "location": "Boston, MA or Remote",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Mid-level",
+      "employment": "Full Time",
+      "skills": [
+        "Prototyping",
+        "Wireframing"
+      ],
+      "url": "https://jobs.lever.co/ellevationeducation/34a4c59b-112e-4889-9162-9b7cfc46f1cd/apply",
+      "source": "lever",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "lever:life:ac316ab9-02a8-4410-92a4-17a394a39333",
+      "sourceKey": "lever:life",
+      "title": "Senior Product Designer",
+      "company": "Life.Church",
+      "location": "Edmond, OK",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Onsite",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Senior",
+      "employment": "Full-Time/ Salary",
+      "skills": [],
+      "url": "https://jobs.lever.co/life/ac316ab9-02a8-4410-92a4-17a394a39333/apply",
+      "source": "lever",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "lever:life:bebe266c-9cd5-4bd5-a525-1e817a7585a9",
+      "sourceKey": "lever:life",
+      "title": "Product Designer",
+      "company": "Life.Church",
+      "location": "Edmond, OK",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Onsite",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Full-Time/ Salary",
+      "skills": [],
+      "url": "https://jobs.lever.co/life/bebe266c-9cd5-4bd5-a525-1e817a7585a9/apply",
+      "source": "lever",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "lever:spiria:5c323c5d-8600-4c98-8ece-4a3e5d609292",
+      "sourceKey": "lever:spiria",
+      "title": "Designer UX",
+      "company": "Spiria",
+      "location": "Montreal; Gatineau; Toronto",
+      "countries": [
+        "CA"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "FR",
+      "skills": [],
+      "url": "https://jobs.lever.co/spiria/5c323c5d-8600-4c98-8ece-4a3e5d609292/apply",
+      "source": "lever",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "lever:spiria:a245b5d3-4571-4349-8f57-78c5712008a6",
+      "sourceKey": "lever:spiria",
+      "title": "UX Designer",
+      "company": "Spiria",
+      "location": "Montreal; Gatineau; Toronto",
+      "countries": [
+        "CA"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "EN",
+      "skills": [
+        "Prototyping"
+      ],
+      "url": "https://jobs.lever.co/spiria/a245b5d3-4571-4349-8f57-78c5712008a6/apply",
+      "source": "lever",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "lever:termgrid:1d06d128-233a-48c5-8d88-7ee136599db3",
+      "sourceKey": "lever:termgrid",
+      "title": "Product Designer - Remote",
+      "company": "Termgrid",
+      "location": "San Francisco",
+      "countries": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "San Francisco",
+      "seniority": "Not specified",
+      "employment": "Full-time",
+      "skills": [],
+      "url": "https://jobs.lever.co/termgrid/1d06d128-233a-48c5-8d88-7ee136599db3/apply",
+      "source": "lever",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "lever:termgrid:7e1b5745-d4c1-4642-8cb9-ca1a6ec545bd",
+      "sourceKey": "lever:termgrid",
+      "title": "Product Designer - Remote",
+      "company": "Termgrid",
+      "location": "London",
+      "countries": [
+        "GB"
+      ],
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "",
+      "seniority": "Not specified",
+      "employment": "Full-time",
+      "skills": [],
+      "url": "https://jobs.lever.co/termgrid/7e1b5745-d4c1-4642-8cb9-ca1a6ec545bd/apply",
+      "source": "lever",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    },
+    {
+      "id": "lever:termgrid:9ebc9b6d-d0c2-4821-ae7d-aa34e55831ad",
+      "sourceKey": "lever:termgrid",
+      "title": "Product Designer - Remote",
+      "company": "Termgrid",
+      "location": "India",
+      "countries": [
+        "IN"
+      ],
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "eligibleCountries": [
+        "IN"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "India",
+      "seniority": "Not specified",
+      "employment": "Full-time",
+      "skills": [],
+      "url": "https://jobs.lever.co/termgrid/9ebc9b6d-d0c2-4821-ae7d-aa34e55831ad/apply",
+      "source": "lever",
+      "postedAt": null,
+      "firstSeen": "2026-12-18T06:11:51+00:00",
+      "verifiedAt": "2026-12-18T06:11:51+00:00",
+      "status": "active",
+      "missingCount": 0,
+      "sample": false
+    }
+  ]
+}

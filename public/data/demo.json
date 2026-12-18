@@ -1,0 +1,247 @@
+{
+  "mode": "demo",
+  "jobs": [
+    {
+      "id": "demo:0",
+      "title": "Senior Product Designer",
+      "company": "Studio North",
+      "location": "Worldwide",
+      "workplace": "Remote",
+      "remoteScope": "Worldwide",
+      "countries": [],
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Worldwide",
+      "seniority": "Senior",
+      "employment": "Full-time",
+      "skills": [
+        "Figma",
+        "Design systems",
+        "Prototyping"
+      ],
+      "url": null,
+      "source": "demo",
+      "postedAt": null,
+      "firstSeen": null,
+      "verifiedAt": null,
+      "status": "active",
+      "sample": true
+    },
+    {
+      "id": "demo:1",
+      "title": "UI/UX Designer",
+      "company": "Pixel & Co.",
+      "location": "Colombo, Sri Lanka",
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "countries": [
+        "LK"
+      ],
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Colombo, Sri Lanka",
+      "seniority": "Mid-level",
+      "employment": "Full-time",
+      "skills": [
+        "Figma",
+        "Wireframing"
+      ],
+      "url": null,
+      "source": "demo",
+      "postedAt": null,
+      "firstSeen": null,
+      "verifiedAt": null,
+      "status": "active",
+      "sample": true
+    },
+    {
+      "id": "demo:2",
+      "title": "UX Researcher",
+      "company": "Fieldwork",
+      "location": "London, United Kingdom",
+      "workplace": "Onsite",
+      "remoteScope": "Not specified",
+      "countries": [
+        "GB"
+      ],
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "London, United Kingdom",
+      "seniority": "Senior",
+      "employment": "Full-time",
+      "skills": [
+        "User research",
+        "Usability testing"
+      ],
+      "url": null,
+      "source": "demo",
+      "postedAt": null,
+      "firstSeen": null,
+      "verifiedAt": null,
+      "status": "active",
+      "sample": true
+    },
+    {
+      "id": "demo:3",
+      "title": "Product Designer",
+      "company": "Orbit Studio",
+      "location": "Remote \u2014 APAC",
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "countries": [],
+      "eligibleCountries": [],
+      "eligibleRegions": [
+        "APAC"
+      ],
+      "eligibilityEvidence": "Remote \u2014 APAC",
+      "seniority": "Mid-level",
+      "employment": "Contract",
+      "skills": [
+        "Prototyping",
+        "Figma"
+      ],
+      "url": null,
+      "source": "demo",
+      "postedAt": null,
+      "firstSeen": null,
+      "verifiedAt": null,
+      "status": "active",
+      "sample": true
+    },
+    {
+      "id": "demo:4",
+      "title": "Junior UI Designer",
+      "company": "Form & Function",
+      "location": "Colombo, Sri Lanka",
+      "workplace": "Onsite",
+      "remoteScope": "Not specified",
+      "countries": [
+        "LK"
+      ],
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Colombo, Sri Lanka",
+      "seniority": "Junior",
+      "employment": "Full-time",
+      "skills": [
+        "Visual design",
+        "Figma"
+      ],
+      "url": null,
+      "source": "demo",
+      "postedAt": null,
+      "firstSeen": null,
+      "verifiedAt": null,
+      "status": "active",
+      "sample": true
+    },
+    {
+      "id": "demo:5",
+      "title": "Design Systems Lead",
+      "company": "Layer Labs",
+      "location": "Remote \u2014 United States",
+      "workplace": "Remote",
+      "remoteScope": "Restricted",
+      "countries": [
+        "US"
+      ],
+      "eligibleCountries": [
+        "US"
+      ],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote \u2014 United States",
+      "seniority": "Lead / Staff",
+      "employment": "Full-time",
+      "skills": [
+        "Design systems",
+        "Accessibility"
+      ],
+      "url": null,
+      "source": "demo",
+      "postedAt": null,
+      "firstSeen": null,
+      "verifiedAt": null,
+      "status": "active",
+      "sample": true
+    },
+    {
+      "id": "demo:6",
+      "title": "UX Design Intern",
+      "company": "Bright Studio",
+      "location": "Toronto, Canada",
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "countries": [
+        "CA"
+      ],
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Toronto, Canada",
+      "seniority": "Internship",
+      "employment": "Internship",
+      "skills": [
+        "Wireframing",
+        "User research"
+      ],
+      "url": null,
+      "source": "demo",
+      "postedAt": null,
+      "firstSeen": null,
+      "verifiedAt": null,
+      "status": "active",
+      "sample": true
+    },
+    {
+      "id": "demo:7",
+      "title": "Interaction Designer",
+      "company": "Common Ground",
+      "location": "Remote",
+      "workplace": "Remote",
+      "remoteScope": "Not specified",
+      "countries": [],
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Remote",
+      "seniority": "Not specified",
+      "employment": "Full-time",
+      "skills": [
+        "Interaction design",
+        "Prototyping"
+      ],
+      "url": null,
+      "source": "demo",
+      "postedAt": null,
+      "firstSeen": null,
+      "verifiedAt": null,
+      "status": "active",
+      "sample": true
+    },
+    {
+      "id": "demo:8",
+      "title": "Product Designer II",
+      "company": "Kindred",
+      "location": "Berlin, Germany",
+      "workplace": "Hybrid",
+      "remoteScope": "Not specified",
+      "countries": [
+        "DE"
+      ],
+      "eligibleCountries": [],
+      "eligibleRegions": [],
+      "eligibilityEvidence": "Berlin, Germany",
+      "seniority": "Mid-level",
+      "employment": "Full-time",
+      "skills": [
+        "Figma",
+        "Design systems"
+      ],
+      "url": null,
+      "source": "demo",
+      "postedAt": null,
+      "firstSeen": null,
+      "verifiedAt": null,
+      "status": "active",
+      "sample": true
+    }
+  ]
+}
